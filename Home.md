@@ -10,13 +10,13 @@
 
 * нажмите  **+Create New Instanct**
 
-* Name **любое значение **
+* Name **любое значение**
 
 * Plan  **Cute Cat (Free)**
 
 * Data center **EU-West-1 (Ireland)**
 
-* Tags **любое значение **
+* Tags **любое значение**
 
 * Нажать по **Create New Instance**
 
