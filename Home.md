@@ -4,6 +4,8 @@
 
 [Само устройство останется таким же](https://github.com/martinhol221/SIM800L_DTMF_control/blob/master/README.md) изменится только прошивка и функции управления. 
 
+https://github.com/martinhol221/SIM800L_DTMF_control/raw/master/img/conecting-001.JPG
+
 **Останется:**
 
 * Входящий звонок, автоподъем, распознавание DTMF команд `123`,`789`,`*` и `#` для запуска
