@@ -1,6 +1,6 @@
 Mqtt dash > Импорт/экспорт метрик: > подписаться и ждать метрики.
 
-***
+![](https://github.com/martinhol221/SIM800L_MQTT/blob/master/other/daschbord_7.0.jpg)
 
 Cloudmqtt.com > WEBSOCKET UI
 Send message
